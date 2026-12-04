@@ -22,13 +22,13 @@
 .acg-page { color: var(--acg-copy); font-family: "DM Sans", sans-serif; font-size: 18px; line-height: 1.65; }
 .acg-page * { box-sizing: border-box; }
 .acg-page h1, .acg-page h2, .acg-page h3, .acg-page h4 {
-  color: var(--acg-heading); font-family: "Inter", sans-serif; font-weight: 700; margin: 0; text-wrap: pretty;
+  color: var(--acg-heading); font-family: "Inter", sans-serif; font-weight: 700; margin: 0; text-wrap: pretty; word-spacing: normal !important;
 }
 .acg-page h1 { font-size: clamp(48px, 6.25vw, 80px); letter-spacing: -.04em; line-height: 1.04; }
 .acg-page h2 { font-size: clamp(34px, 4.1vw, 56px); letter-spacing: -.03em; line-height: 1.08; }
 .acg-page h3 { font-size: 28px; letter-spacing: -.015em; line-height: 1.2; }
 .acg-page h4 { font-size: 20px; letter-spacing: -.01em; line-height: 1.4; }
-.acg-page p { margin: 0 0 20px; text-wrap: pretty; }
+.acg-page p { margin: 0 0 20px; text-wrap: pretty; word-spacing: normal; }
 .acg-page p:last-child { margin-bottom: 0; }
 .acg-page a { color: var(--acg-heading); }
 .acg-page button, .acg-page input, .acg-page textarea { font: inherit; }
