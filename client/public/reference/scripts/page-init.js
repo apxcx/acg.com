@@ -17,6 +17,20 @@ document.addEventListener('DOMContentLoaded', function () {
     mobile: { breakpoint: 'breakpoint_phone_landscape', mode: 'accordion', followLinks: true },
     link: { effect: '' }
   });
+  var footerEntrances = [
+    ['.breakdance .bde-column-365-145', 0],
+    ['.breakdance .bde-column-365-146', 100],
+    ['.breakdance .bde-column-365-147', 200],
+    ['.breakdance .bde-div-365-132', 300]
+  ];
+  footerEntrances.forEach(function ([selector, delay]) {
+    new BreakdanceEntrance(selector, {
+      animation_type: 'slideUp',
+      duration: { number: 800, unit: 'ms', style: '800ms' },
+      delay: { number: delay, unit: 'ms', style: delay + 'ms' },
+      advanced: { distance: { number: 20, unit: 'px', style: '20px' } }
+    });
+  });
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.querySelectorAll('.acg-reveal').forEach(function (element, index) {
       element.setAttribute('data-acg-reveal-id', String(index));
