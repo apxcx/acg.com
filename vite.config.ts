@@ -170,8 +170,18 @@ function vitePluginPublicPlatformConfig(): Plugin {
 
 const plugins = [vitePluginPublicPlatformConfig(), react(), tailwindcss(), jsxLocPlugin(), vitePluginManusDebugCollector()];
 
+// Complete static HTML per supported page; no client-side routing fallback.
+function htmlEntries(directory: string): string[] {
+  return fs.readdirSync(directory, { withFileTypes: true }).flatMap(entry => {
+    if (entry.name === "public" || entry.name === "src") return [];
+    const fullPath = path.join(directory, entry.name);
+    return entry.isDirectory() ? htmlEntries(fullPath) : entry.name.endsWith(".html") ? [fullPath] : [];
+  });
+}
+
 export default defineConfig({
   plugins,
+  appType: "mpa",
   resolve: {
     alias: {
       "@": path.resolve(import.meta.dirname, "client", "src"),
@@ -185,6 +195,7 @@ export default defineConfig({
   build: {
     outDir: path.resolve(import.meta.dirname, "dist/public"),
     emptyOutDir: true,
+    rollupOptions: { input: htmlEntries(path.resolve(import.meta.dirname, "client")) },
   },
   server: {
     host: true,

@@ -1,1 +1,48 @@
-{"routes":[{"path":"/","title":"ACG Human Capital Solutions"}]}
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Home"
+    },
+    {
+      "path": "/about/",
+      "title": "About Us"
+    },
+    {
+      "path": "/team/",
+      "title": "Our Team"
+    },
+    {
+      "path": "/services/",
+      "title": "Our Services"
+    },
+    {
+      "path": "/services/life-orientations/",
+      "title": "Life Orientations"
+    },
+    {
+      "path": "/services/innovative-thinking-system/",
+      "title": "Innovative Thinking System"
+    },
+    {
+      "path": "/services/service-quality-solutions/",
+      "title": "Service Quality Solutions"
+    },
+    {
+      "path": "/services/future-fit-collab/",
+      "title": "Future Fit Collab"
+    },
+    {
+      "path": "/partners/",
+      "title": "Partners & Clients"
+    },
+    {
+      "path": "/activities/",
+      "title": "Activities & Speaking Engagements"
+    },
+    {
+      "path": "/contact/",
+      "title": "Contact Us"
+    }
+  ]
+}
